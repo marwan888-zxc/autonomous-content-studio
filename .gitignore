@@ -1,0 +1,13 @@
+# secrets and runtime state never leave this machine
+secrets/*
+!secrets/.env.example
+state/
+logs/
+backups/
+work/
+channels/
+config/settings.json
+__pycache__/
+*.pyc
+*.db
+.env

@@ -1,0 +1,31 @@
+{
+  "owner": "YOUR_NAME",
+  "timezone": "Africa/Cairo",
+  "intensity": "medium",
+  "channels": ["byte-tales"],
+  "limits": {
+    "videos_per_day": 2,
+    "renders_per_day": 4,
+    "claude_runs_per_day": 24,
+    "comment_replies_per_run": 15,
+    "vidiq_credits_without_approval": 0
+  },
+  "slots_cairo": ["14:00", "20:00"],
+  "approval": {"telegram": true, "gmail": true, "required": true},
+  "platforms": {"youtube": {"enabled": true, "method": "api"}, "tiktok": {"enabled": true, "method": "chrome"}, "instagram": {"enabled": false}},
+  "trend_sources": {
+    "youtube_regions": ["US", "EG", "ID", "GB"],
+    "google_trends_geos": ["US", "EG", "ID", "GB"],
+    "reddit_subs": [],
+    "news_queries": ["gaming", "video games", "GTA 6", "Nvidia", "PlayStation", "AI"],
+    "wikipedia_langs": ["en"]
+  },
+  "studio": {
+    "dir": "C:\\path\\to\\studio",
+    "skill": "C:\\path\\to\\blender-procedural-studio",
+    "blender": "C:\\path\\to\\blender.exe",
+    "ffmpeg": "ffmpeg"
+  },
+  "gmail_to": "you@example.com"
+}
+
